@@ -1,0 +1,21 @@
+body 
+{
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  color: black;
+  background-color: #5189a3ad;
+  height: 100%;
+}
+
+.nav-btn {
+  background-color: #ffffff;
+  border: none;
+  padding: 10px 20px;
+  margin: 5px;
+  cursor: pointer;
+  color: black;
+  font-size: 26px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}

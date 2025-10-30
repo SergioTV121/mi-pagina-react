@@ -1,0 +1,45 @@
+
+
+
+export default
+[
+    {
+        "section":"inicio",
+        "title":"Bienvenido",
+        "content":[
+            {
+                "name":"carousel_inicio"
+            },
+            {
+                "title":"soporte_tecnico",
+                "subtitle":"Te brindamos asistencia técnica en dispositivos digitales:",
+                "content":
+                [
+                    "Computadoras",
+                    "Laptops",
+                    "Celulares",
+                    "Tablets",
+                    "Televisores",
+                    "Impresoras",
+                    "Y mas."
+                ]
+            },
+            {
+                "title":"consultor_ia",
+                "subtitle":"Te ayudamos a adaptarte a la era de la IA.",
+                "content":
+                [
+                    "IA aplicada en tu negocio.",
+                    "Prompt Engineering.",
+                    "Automatización de procesos.",
+                    "Sesiones Informativas.",
+                    "Orientación en el uso de la IA."
+                ]
+            },
+            {
+                "title":"noticias_ia",
+                "subtitle":"Mantente Actualizado con las Últimas Noticias de IA.",
+            }
+        ]
+    },
+]
